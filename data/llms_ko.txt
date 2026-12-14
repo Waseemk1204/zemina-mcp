@@ -1,0 +1,316 @@
+# 재미나 (ZemiNa)
+
+> 재미나는 WAGZAK(와그작, 주식회사 서커스컴퍼니)이 만드는 무료 인쇄 활동지 사이트입니다. 종이와 연필로 생각하고 말하고 쓰는 활동지 217종을 51개 언어로 제공합니다. 회원 가입이나 결제 없이 PDF 를 내려받아 인쇄해 씁니다.
+
+갱신: 2026-12-14 · 정본 주소: https://zemina.wagzak.io/ko/contents · 모든 활동 주소는 `/<언어>/contents/<갈래>/<이름>` 꼴이며 언어 부분만 바꾸면 같은 활동의 다른 언어 쪽입니다.
+
+## 어떻게 쓰나
+
+- 활동을 고른다 → 「받기」로 PDF 를 내려받거나 「인쇄」로 바로 인쇄한다 → 종이에 쓰거나 말하며 한다.
+- 형식: 카드 · 페이퍼 · 저널 · 게임 · 필사 · 활동지. 활동마다 혼자 하는 것(1인)과 둘 이상이 함께 하는 것(2인+ 등)이 표시돼 있다.
+- 각 활동 쪽에 「이렇게 해보세요」(사용 순서)와 「언제 누구와」(쓰임새)가 있다.
+- 화면 아래 「문의·제보」로 오타·바람을 보낼 수 있다(회사 문의 메일로 간다).
+
+## 자주 묻는 것
+
+- **무료인가요?** 네. 모든 활동지가 무료이고 회원 가입이나 결제가 없습니다.
+- **어떤 언어가 있나요?** 51개 언어(한국어 정본 · 영어 · 일본어 · 중국어 · 스페인어 등). 주소의 언어 부분을 바꾸면 됩니다(아래 「언어별 주소」).
+- **종이가 꼭 필요한가요?** 활동지는 인쇄해 쓰도록 만들었지만, 대화 카드는 화면으로 보며 말로 해도 됩니다.
+- **몇 살부터인가요?** 활동마다 다르며 나이 표시는 아직 활동 자료에 없습니다. 어린이와 어른이 함께 하는 대화·놀이 활동과 어른 혼자 하는 글쓰기·따라쓰기 활동이 섞여 있습니다.
+- **누가 만드나요?** WAGZAK(와그작)을 운영하는 주식회사 서커스컴퍼니(https://wagzak.io/)가 직접 만듭니다.
+
+## 활동 217종 (갈래 6)
+
+### 대화 (talk) — 51종
+
+- [하루 한 장 질문](https://zemina.wagzak.io/ko/contents/talk/daily-question): 하루 한 장, 마음 가는 질문 · 카드 · 1인+ · 4쪽
+- [마음의 날씨](https://zemina.wagzak.io/ko/contents/talk/mind-weather): 오늘 마음에 가장 가까운 날씨 · 카드 · 1인+ · 4쪽
+- [가족 질문 카드](https://zemina.wagzak.io/ko/contents/talk/family-questions): 둘러앉아 한 장씩 뽑는 가족 대화 · 카드 · 2–6인 · 4쪽
+- [서로 알아가는 질문](https://zemina.wagzak.io/ko/contents/talk/get-to-know-each-other): 서로 알아가는 질문 카드 · 카드 · 2인 · 4쪽
+- [처음 만난 모임의 질문](https://zemina.wagzak.io/ko/contents/talk/first-meeting-questions): 처음 만난 모임을 여는 아이스브레이킹 질문 · 카드 · 3–8인 · 4쪽
+- [동료와 차 한 잔](https://zemina.wagzak.io/ko/contents/talk/tea-with-a-colleague): 동료와 쉬며 나누는 팀빌딩 질문 · 카드 · 2–6인 · 4쪽
+- [새로 온 사람에게 묻기](https://zemina.wagzak.io/ko/contents/talk/ask-the-new-person): 새로 온 사람과 여는 팀빌딩 질문 · 카드 · 2인+ · 4쪽
+- [떠나기 전 함께 나누기](https://zemina.wagzak.io/ko/contents/talk/before-we-part): 떠나기 전 남은 마음과 다음 여정을 정리하는 카드 · 카드 · 1인+ · 5쪽
+- [처음 만난 둘의 질문](https://zemina.wagzak.io/ko/contents/talk/first-questions-for-two): 처음 만난 연인을 위한 커플 질문 카드 · 카드 · 2인 · 4쪽
+- [함께한 백 일의 질문](https://zemina.wagzak.io/ko/contents/talk/our-first-hundred-days): 백 일의 커플 질문 카드 · 카드 · 2인 · 4쪽
+- [익숙해진 둘의 질문](https://zemina.wagzak.io/ko/contents/talk/when-we-get-used-to-each-other): 익숙해진 연인을 위한 커플 질문 카드 · 카드 · 2인 · 4쪽
+- [함께한 한 해의 질문](https://zemina.wagzak.io/ko/contents/talk/our-first-year): 한 해를 함께한 연인·부부 대화 질문 · 카드 · 2인 · 5쪽
+- [다툰 뒤 다시 말하기](https://zemina.wagzak.io/ko/contents/talk/talk-after-a-fight): 다툰 뒤의 밤에 둘이 다시 말을 여는 질문 · 카드 · 2인 · 5쪽
+- [우리가 부부가 된다면?](https://zemina.wagzak.io/ko/contents/talk/if-we-become-married): 부부가 될 둘이 미리 나누는 질문 · 카드 · 2인 · 5쪽
+- [결혼식을 앞두고](https://zemina.wagzak.io/ko/contents/talk/before-the-wedding): 결혼식을 앞둔 둘이 함께 준비하는 질문 · 카드 · 2인 · 5쪽
+- [이별이 고민될 때](https://zemina.wagzak.io/ko/contents/talk/when-we-think-of-parting): 이별을 고민하는 둘이 먼저 나누는 질문 · 카드 · 2인 · 4쪽
+- [헤어진 뒤에](https://zemina.wagzak.io/ko/contents/talk/after-we-part): 헤어진 뒤의 나를 다시 돌보는 질문 · 카드 · 2인 · 5쪽
+- [둘이서 깊이 묻는 질문](https://zemina.wagzak.io/ko/contents/talk/questions-for-two): 마주 앉아 번갈아, 조금 더 깊이 · 카드 · 2인 · 5쪽
+- [두 갈래로 묻는 질문](https://zemina.wagzak.io/ko/contents/talk/two-way-questions): 정답 없는 두 갈래, 나는 어느 쪽 · 카드 · 2–6인 · 5쪽
+- [상대가 되어 답하기](https://zemina.wagzak.io/ko/contents/talk/answer-as-the-other): 상대가 되어, 대신 답해 보기 · 카드 · 2인 · 4쪽
+- [다른 언어의 마음 낱말](https://zemina.wagzak.io/ko/contents/talk/words-for-feelings): 우리말에 없는 마음의 낱말 · 카드 · 1인+ · 4쪽
+- [오래된 생각을 만나는 카드](https://zemina.wagzak.io/ko/contents/talk/old-thoughts): 오래 살아남은 생각 한 조각 · 카드 · 1인 · 4쪽
+- [이번 주 나를 위한 작은 나들이](https://zemina.wagzak.io/ko/contents/talk/small-outing): 이번 주, 나를 위한 작은 나들이 · 카드 · 1인 · 4쪽
+- [끝과 오늘을 생각하는 질문](https://zemina.wagzak.io/ko/contents/talk/end-and-today): 끝을 생각하며, 오늘을 또렷하게 · 카드 · 1인+ · 5쪽
+- [Taaruf 1 · 타아루프 전, 나는 준비가 됐을까?](https://zemina.wagzak.io/ko/contents/talk/before-taaruf): 타아루프 전에 나의 준비를 살피는 질문 · 카드 · 1인 · 5쪽
+- [Taaruf 2 · 첫 만남, 이 사람은 누구일까?](https://zemina.wagzak.io/ko/contents/talk/at-first-taaruf): 첫 타아루프에서 서로를 알아 가는 질문 · 카드 · 2인+ · 4쪽
+- [Taaruf 3 · 이 사람의 평범한 하루](https://zemina.wagzak.io/ko/contents/talk/ordinary-day-taaruf): 두세 달째 타아루프에서 서로의 평범한 하루를 알아 가는 질문 · 카드 · 2인+ · 5쪽
+- [Taaruf 4 · 나는 어떻게 마음을 건넬까?](https://zemina.wagzak.io/ko/contents/talk/show-i-care-taaruf): 두세 달째 타아루프에서 서로 마음을 건네는 방식을 알아 가는 질문 · 카드 · 2인+ · 4쪽
+- [오늘의 우리](https://zemina.wagzak.io/ko/contents/talk/today-us): 부부 대화카드 - 오늘의 우리 · 카드 · 2인 · 4쪽
+- [오래 담아 둔 말](https://zemina.wagzak.io/ko/contents/talk/words-held-close): 부부 대화카드 - 오래 담아 둔 말 · 카드 · 2인 · 5쪽
+- [애쓰는 자리](https://zemina.wagzak.io/ko/contents/talk/shared-effort): 부부 대화카드 - 애쓰는 자리 · 카드 · 2인 · 5쪽
+- [몸이 보내는 신호](https://zemina.wagzak.io/ko/contents/talk/body-signals): 부부 대화카드 - 몸이 보내는 신호 · 카드 · 2인 · 4쪽
+- [내가 아빠엄마가 된다면?](https://zemina.wagzak.io/ko/contents/talk/becoming-parents): 부부 대화카드 - 내가 아빠엄마가 된다면? · 카드 · 2인 · 5쪽
+- [아이를 기다리며](https://zemina.wagzak.io/ko/contents/talk/waiting-for-our-child): 부부 대화카드 - 아이를 기다리며 · 카드 · 2인 · 5쪽
+- [오지 못한 아이에게](https://zemina.wagzak.io/ko/contents/talk/to-the-child-we-miss): 부부 대화카드 - 오지 못한 아이에게 · 카드 · 2인 · 5쪽
+- [아이의 성장통](https://zemina.wagzak.io/ko/contents/talk/growing-together): 가족 대화카드 - 아이의 성장통 · 카드 · 2인+ · 5쪽
+- [아이의 독립](https://zemina.wagzak.io/ko/contents/talk/childs-independence): 가족 대화카드 - 아이의 독립 · 카드 · 2인+ · 5쪽
+- [우리 집 이야기](https://zemina.wagzak.io/ko/contents/talk/our-family-stories): 가족 대화카드 - 우리 집 이야기 · 카드 · 2인+ · 4쪽
+- [우리 집 탐험](https://zemina.wagzak.io/ko/contents/talk/exploring-our-home): 가족 대화카드 - 우리 집 탐험 · 카드 · 2인+ · 4쪽
+- [새 식구가 왔어요](https://zemina.wagzak.io/ko/contents/talk/welcoming-a-baby): 가족 대화카드 - 새 식구가 왔어요 · 카드 · 2인+ · 5쪽
+- [말이 엇갈릴 때](https://zemina.wagzak.io/ko/contents/talk/when-family-words-miss): 가족 대화카드 - 말이 엇갈릴 때 · 카드 · 2인+ · 5쪽
+- [나란히 자란 날들](https://zemina.wagzak.io/ko/contents/talk/growing-up-as-siblings): 가족 대화카드 - 나란히 자란 날들 · 카드 · 2인+ · 4쪽
+- [엄마와 나](https://zemina.wagzak.io/ko/contents/talk/mom-and-me): 가족 대화카드 - 엄마와 나 · 카드 · 2인+ · 5쪽
+- [아빠와 나](https://zemina.wagzak.io/ko/contents/talk/dad-and-me): 가족 대화카드 - 아빠와 나 · 카드 · 2인+ · 5쪽
+- [곁에 있는 반려동물](https://zemina.wagzak.io/ko/contents/talk/life-with-our-pet): 가족 대화카드 - 곁에 있는 반려동물 · 카드 · 2인+ · 4쪽
+- [아직 함께 있을 때](https://zemina.wagzak.io/ko/contents/talk/while-we-are-together): 가족 대화카드 - 아직 함께 있을 때 · 카드 · 2인+ · 5쪽
+- [그리움이 오는 날](https://zemina.wagzak.io/ko/contents/talk/when-we-miss-someone): 가족 대화카드 - 그리움이 오는 날 · 카드 · 2인+ · 5쪽
+- [반려동물을 보내고](https://zemina.wagzak.io/ko/contents/talk/remembering-our-pet): 가족 대화카드 - 반려동물을 보내고 · 카드 · 2인+ · 4쪽
+- [Taaruf 5 · 우리는 어떻게 한 가족이 될까?](https://zemina.wagzak.io/ko/contents/talk/one-family-taaruf): 두세 달째 타아루프에서 두 가족이 한 가족이 되어 가는 길을 함께 보는 질문 · 카드 · 2인+ · 5쪽
+- [Taaruf 6 · 우리 밖의 세상](https://zemina.wagzak.io/ko/contents/talk/world-outside-us-taaruf): 두세 달째 타아루프에서 우리 둘과 바깥세상 사이의 경계를 함께 보는 질문 · 카드 · 2인+ · 4쪽
+- [식탁에 둘러앉아](https://zemina.wagzak.io/ko/contents/talk/gather-around-the-table): 가족 대화카드 — 식탁에 둘러앉아 · 카드 · 2–6인 · 4쪽
+
+### 표현 (self) — 40종
+
+- [그림으로 만나기](https://zemina.wagzak.io/ko/contents/self/draw-your-heart): 말로 못 한 마음을 손끝으로 · 페이퍼 · 1–2인
+- [아침 세 줄](https://zemina.wagzak.io/ko/contents/self/morning-three-lines): 아침 일기처럼 쓰는 하루 세 줄 · 저널 · 1인
+- [일 년 뒤의 나에게 쓰는 편지](https://zemina.wagzak.io/ko/contents/self/letter-to-future-self): 일 년 뒤의 나에게 부치는 편지 · 페이퍼 · 1인
+- [부치지 않는 편지](https://zemina.wagzak.io/ko/contents/self/unsent-letter): 부치지 않을 것을 알고 쓰는 편지 · 페이퍼 · 1인
+- [하루 한 줄 기록](https://zemina.wagzak.io/ko/contents/self/one-line-a-day): 하루의 끝, 오늘을 단 한 줄로 · 저널 · 1인
+- [잠들기 전 고마움 세 가지](https://zemina.wagzak.io/ko/contents/self/three-things-to-thank): 잠들기 전 오 분, 감사 일기 세 조각 · 저널 · 1인
+- [오늘 처음 해 본 일](https://zemina.wagzak.io/ko/contents/self/first-thing-today): 오늘 처음 해 본 일을 남기는 일주일 저널 · 저널 · 1인
+- [곁의 사물 그리기](https://zemina.wagzak.io/ko/contents/self/draw-an-everyday-object): 곁의 물건 하나를 처음 보듯 · 페이퍼 · 1인
+- [기억 속 한 장면 그리기](https://zemina.wagzak.io/ko/contents/self/draw-a-memory-scene): 오래 남은 기억 한 장면을, 색과 자리 그대로 · 페이퍼 · 1인
+- [선으로 그리는 오늘 마음](https://zemina.wagzak.io/ko/contents/self/draw-todays-mood-in-lines): 오늘의 마음을 색 없이 선으로만 · 페이퍼 · 1인
+- [오늘 전하는 고마움](https://zemina.wagzak.io/ko/contents/self/gratitude-delivered): 쓰고 나서 정말로 건네는 고마움 편지 · 페이퍼 · 1인
+- [그때의 나에게](https://zemina.wagzak.io/ko/contents/self/letter-to-past-self): 그때의 나를 지금의 말로 다독이며 · 페이퍼 · 1인
+- [소중한 것과 목표 찾기](https://zemina.wagzak.io/ko/contents/self/find-what-matters): 소중한 것과, 소중한 까닭 · 페이퍼 · 1인
+- [시간의 주인 나침반](https://zemina.wagzak.io/ko/contents/self/compass-of-time): 시간이 가리키는 오늘의 방향 · 페이퍼 · 1인
+- [기쁨의 자리 나침반](https://zemina.wagzak.io/ko/contents/self/compass-of-joy): 몸과 마음이 기뻐하는 자리 · 페이퍼 · 1인
+- [두려움의 뿌리 나침반](https://zemina.wagzak.io/ko/contents/self/compass-of-fear): 망설임이 가리키는 곳 · 페이퍼 · 1인
+- [곁의 사람 나침반](https://zemina.wagzak.io/ko/contents/self/compass-of-people): 곁에 있는 사람이 만드는 방향 · 페이퍼 · 1인
+- [몰입의 힘 나침반](https://zemina.wagzak.io/ko/contents/self/compass-of-flow): 빠져드는 일과 쓸모가 만나는 곳 · 페이퍼 · 1인
+- [남길 것 나침반](https://zemina.wagzak.io/ko/contents/self/compass-of-legacy): 남기고 싶은 것과 오늘의 씨앗 · 페이퍼 · 1인
+- [오늘의 결 나침반](https://zemina.wagzak.io/ko/contents/self/compass-of-today): 하루에서 건져 올리는 작은 것들 · 페이퍼 · 1인
+- [놓아주는 힘 나침반](https://zemina.wagzak.io/ko/contents/self/compass-of-letting-go): 그만두는 것도 하나의 방향 · 페이퍼 · 1인
+- [첫걸음의 힘 나침반](https://zemina.wagzak.io/ko/contents/self/compass-of-firsts): 호기심이 가리키는 첫걸음 · 페이퍼 · 1인
+- [말의 힘 나침반](https://zemina.wagzak.io/ko/contents/self/compass-of-words): 나를 움직인 말, 내가 쓰는 말 · 페이퍼 · 1인
+- [하루 한 걸음 여정 기록](https://zemina.wagzak.io/ko/contents/self/journey): 한 가지 여정을 정하고 하루 한 걸음 · 저널 · 1인
+- [나의 여정 · 새 습관](https://zemina.wagzak.io/ko/contents/self/journey-new-habit): 새 습관을 아주 작게 이어 가는 여정 저널 · 저널 · 1인
+- [나의 여정 · 몸 돌봄](https://zemina.wagzak.io/ko/contents/self/journey-body-care): 몸 돌봄을 하루 한 칸 남기는 여정 저널 · 저널 · 1인
+- [나의 여정 · 마음 회복](https://zemina.wagzak.io/ko/contents/self/journey-heart-recovery): 마음 회복을 천천히 따라가는 여정 저널 · 저널 · 1인
+- [나의 여정 · 배움](https://zemina.wagzak.io/ko/contents/self/journey-learning): 배움을 작게 쪼개 이어 가는 여정 저널 · 저널 · 1인
+- [나의 여정 · 관계](https://zemina.wagzak.io/ko/contents/self/journey-relationship): 한 사람과의 관계를 다정하게 돌보는 여정 저널 · 저널 · 1인
+- [나의 여정 · 긴 프로젝트](https://zemina.wagzak.io/ko/contents/self/journey-long-project): 긴 프로젝트를 포기하지 않게 나누는 여정 저널 · 저널 · 1인
+- [나의 여정 · 비우기](https://zemina.wagzak.io/ko/contents/self/journey-decluttering): 쌓인 것을 덜어 내며 자리를 만드는 여정 저널 · 저널 · 1인
+- [나의 인생 곡선](https://zemina.wagzak.io/ko/contents/self/life-curve): 지나온 길을 한 줄의 곡선으로 · 페이퍼 · 1인
+- [한 해의 곡선](https://zemina.wagzak.io/ko/contents/self/year-curve): 올해를 한 줄의 곡선으로 그려 보는 종이 · 페이퍼 · 1인
+- [기억의 지도](https://zemina.wagzak.io/ko/contents/self/memory-map): 어릴 적 그 동네를 기억만으로 · 페이퍼 · 1인+
+- [서른한 밤의 질문 · 나](https://zemina.wagzak.io/ko/contents/self/thirty-one-nights-self): 밤마다 한 가지씩, 요즘의 나를 · 저널 · 1인
+- [서른한 밤의 질문 · 사랑](https://zemina.wagzak.io/ko/contents/self/thirty-one-nights-love): 아끼는 마음을 천천히 돌보기 · 저널 · 1인
+- [서른한 밤의 질문 · 애증](https://zemina.wagzak.io/ko/contents/self/thirty-one-nights-ambivalence): 미움과 사랑이 겹친 자리를 · 저널 · 1인
+- [서른한 밤의 질문 · 음식](https://zemina.wagzak.io/ko/contents/self/thirty-one-nights-food): 먹는 일로 나를 만나는 시간 · 저널 · 1인
+- [서른한 밤의 질문 · 인생](https://zemina.wagzak.io/ko/contents/self/thirty-one-nights-life): 지나온 길을 천천히 보는 시간 · 저널 · 1인
+- [서른한 밤의 질문 · 몸](https://zemina.wagzak.io/ko/contents/self/thirty-one-nights-body): 몸이 하는 말을 듣는 시간 · 저널 · 1인
+
+### 표현 (world) — 28종
+
+- [꽃 세밀화 컬러링](https://zemina.wagzak.io/ko/contents/world/coloring-flower): 꽃을 색칠하며 잠시 쉬어 가요. · 페이퍼 · 1인
+- [동물 세밀화 컬러링](https://zemina.wagzak.io/ko/contents/world/coloring-animal): 동물 그림을 색칠하며 잠시 쉬어 가요. · 페이퍼 · 1인
+- [세계 자연 여행 컬러링](https://zemina.wagzak.io/ko/contents/world/coloring-nature): 세계 자연을 색칠하며 여행해요. · 페이퍼 · 1인
+- [세계의 건축물 컬러링](https://zemina.wagzak.io/ko/contents/world/coloring-architecture): 가보고 싶은 건축물을 색칠하며 여행해요. · 페이퍼 · 1인
+- [새 세밀화 컬러링](https://zemina.wagzak.io/ko/contents/world/coloring-birds): 물가의 새들을 색칠하며 마음을 쉬어요. · 페이퍼 · 1인
+- [호기심 씨앗 · 과일](https://zemina.wagzak.io/ko/contents/world/curiosity-fruit): 과일에서 시작하는 호기심 씨앗 · 카드 · 1–2인
+- [호기심 씨앗 · 물건](https://zemina.wagzak.io/ko/contents/world/curiosity-things): 물건 속 원리를 묻는 호기심 씨앗 · 카드 · 1–2인
+- [호기심 씨앗 · 발명](https://zemina.wagzak.io/ko/contents/world/curiosity-inventions): 발명품을 따라가 보는 호기심 씨앗 · 카드 · 1–2인
+- [호기심 씨앗 · 자연](https://zemina.wagzak.io/ko/contents/world/curiosity-nature): 자연 현상을 붙잡는 호기심 씨앗 · 카드 · 1–2인
+- [호기심 씨앗 · 몸](https://zemina.wagzak.io/ko/contents/world/curiosity-body): 내 몸을 질문으로 보는 호기심 씨앗 · 카드 · 1–2인
+- [호기심 씨앗 · 소리](https://zemina.wagzak.io/ko/contents/world/curiosity-sound): 귀로 지나친 것을 질문으로 보는 호기심 씨앗 · 카드 · 1–2인
+- [호기심 탐구](https://zemina.wagzak.io/ko/contents/world/curiosity): 궁금한 한 가지를 따라가는 탐구 종이 · 페이퍼 · 1–2인
+- [처음 만나는 낱말카드 1](https://zemina.wagzak.io/ko/contents/world/first-word-cards): 한 글자 낱말을 그림과 함께 만나요. · 카드 · 1인+ · 6쪽
+- [처음 만나는 낱말카드 2](https://zemina.wagzak.io/ko/contents/world/first-word-cards2): 두 글자 낱말을 그림과 함께 만나요. · 카드 · 1인+ · 6쪽
+- [처음 만나는 동물카드](https://zemina.wagzak.io/ko/contents/world/first-animal-cards): 동물의 이름과 모습을 그림과 함께 만나요. · 카드 · 1인+ · 6쪽
+- [처음 만나는 과일·채소](https://zemina.wagzak.io/ko/contents/world/world-fruit-vegetable-cards): 과일과 채소를 그림과 함께 만나요. · 카드 · 1인+ · 6쪽
+- [처음 만나는 탈것](https://zemina.wagzak.io/ko/contents/world/first-vehicle-cards): 탈것의 이름과 모습을 그림과 함께 만나요. · 카드 · 1인+ · 6쪽
+- [처음 만나는 도구](https://zemina.wagzak.io/ko/contents/world/first-tool-cards): 도구의 이름과 모습을 그림과 함께 만나요. · 카드 · 1인+ · 6쪽
+- [처음 만나는 우주](https://zemina.wagzak.io/ko/contents/world/first-space-cards): 우주를 이루는 낱말과 우주 탐험의 모습을 그림과 함께 만나요. · 카드 · 1인+ · 5쪽
+- [처음 만나는 공룡](https://zemina.wagzak.io/ko/contents/world/first-dinosaur-cards): 공룡과 익룡, 바다와 빙하기의 선사시대 동물을 그림과 함께 만나요. · 카드 · 1인+ · 4쪽
+- [처음 만나는 식물](https://zemina.wagzak.io/ko/contents/world/first-plant-cards): 식물의 모습을 그림카드로 만나요. · 카드 · 1인+ · 6쪽
+- [처음 만나는 악기](https://zemina.wagzak.io/ko/contents/world/first-instrument-cards): 악기의 모습을 그림카드로 만나요. · 카드 · 1인+ · 4쪽
+- [처음 만나는 바다](https://zemina.wagzak.io/ko/contents/world/first-ocean-cards): 바다의 모습을 그림카드로 만나요. · 카드 · 1인+ · 5쪽
+- [처음 만나는 몸](https://zemina.wagzak.io/ko/contents/world/first-body-cards): 몸의 모습을 그림카드로 만나요. · 카드 · 1인+ · 4쪽
+- [처음 만나는 세계음식 1](https://zemina.wagzak.io/ko/contents/world/first-world-food-1-cards): 세계 음식 시리즈 - 여러 나라의 요리를 만나요. · 카드 · 1인+ · 6쪽
+- [처음 만나는 세계음식 2](https://zemina.wagzak.io/ko/contents/world/first-world-food-2-cards): 세계 여러 나라의 음식을 그림카드로 만나요. · 카드 · 1인+ · 6쪽
+- [처음 만나는 세계디저트 1](https://zemina.wagzak.io/ko/contents/world/first-world-dessert-1-cards): 디저트의 이름과 모습을 그림과 함께 만나요. · 카드 · 1인+ · 6쪽
+- [처음 만나는 세계디저트 2](https://zemina.wagzak.io/ko/contents/world/first-world-dessert-2-cards): 세계 디저트 2 · 여러 나라의 디저트를 만나요. · 카드 · 1인+ · 6쪽
+
+### 토론 (play) — 53종
+
+- [함께 이야기 짓기 · 시](https://zemina.wagzak.io/ko/contents/play/write-a-poem-together): 두 줄에서 시작하는 시 한 편 · 페이퍼 · 1인+
+- [함께 이야기 짓기 · 짧은 이야기](https://zemina.wagzak.io/ko/contents/play/write-a-short-story-together): 지나친 정거장에서 시작하는 이야기 · 페이퍼 · 1인+
+- [함께 이야기 짓기 · 웃긴 이야기](https://zemina.wagzak.io/ko/contents/play/write-a-funny-story-together): 아주 정중하게 말을 거는 냉장고 · 페이퍼 · 1인+
+- [함께 이야기 짓기 · 내 이야기](https://zemina.wagzak.io/ko/contents/play/write-my-story-together): 고장 난 물건에서 딸려 오는 옛일 · 페이퍼 · 1인+
+- [함께 이야기 짓기 · 모험 이야기](https://zemina.wagzak.io/ko/contents/play/write-an-adventure-together): 지도에 없는 「돌아오는 길」 · 페이퍼 · 1인+
+- [함께 이야기 짓기 · 무서운 이야기](https://zemina.wagzak.io/ko/contents/play/write-a-scary-story-together): 계단이 한 칸 더 많았던 밤 · 페이퍼 · 1인+
+- [함께 이야기 짓기 · 시 2](https://zemina.wagzak.io/ko/contents/play/write-a-poem-together-2): 함께 이야기 짓기 시 2 — 새 씨앗 문장 · 페이퍼 · 1인+
+- [함께 이야기 짓기 · 짧은 이야기 2](https://zemina.wagzak.io/ko/contents/play/write-a-short-story-together-2): 함께 이야기 짓기 짧은 이야기 2 — 새 씨앗 문장 · 페이퍼 · 1인+
+- [함께 이야기 짓기 · 웃긴 이야기 2](https://zemina.wagzak.io/ko/contents/play/write-a-funny-story-together-2): 함께 이야기 짓기 웃긴 이야기 2 — 새 씨앗 문장 · 페이퍼 · 1인+
+- [함께 이야기 짓기 · 내 이야기 2](https://zemina.wagzak.io/ko/contents/play/write-my-story-together-2): 함께 이야기 짓기 내 이야기 2 — 새 씨앗 문장 · 페이퍼 · 1인+
+- [함께 이야기 짓기 · 모험 이야기 2](https://zemina.wagzak.io/ko/contents/play/write-an-adventure-together-2): 함께 이야기 짓기 모험 이야기 2 — 새 씨앗 문장 · 페이퍼 · 1인+
+- [함께 이야기 짓기 · 무서운 이야기 2](https://zemina.wagzak.io/ko/contents/play/write-a-scary-story-together-2): 함께 이야기 짓기 무서운 이야기 2 — 새 씨앗 문장 · 페이퍼 · 1인+
+- [암페 · 손뼉과 발로 하는 놀이](https://zemina.wagzak.io/ko/contents/play/ampe-clap-and-step): 손뼉 한 번, 발 하나로 겨루는 놀이 · 게임 · 2인+
+- [루타 지 갈루 · 한 발로 뛰며 손수건을 뺏는 놀이](https://zemina.wagzak.io/ko/contents/play/luta-de-galo): 한 발로 뛰며 상대의 손수건을 뺏는 브라질 놀이 · 게임 · 2인
+- [레드 라이트, 그린 라이트 · 신호에 멈추고 달리는 놀이](https://zemina.wagzak.io/ko/contents/play/red-light-green-light): 신호에 멈추고 달리는 미국 운동장 놀이 · 게임 · 3인+
+- [냐마 냐마 냐마 · 먹는 동물일 때만 뛰는 놀이](https://zemina.wagzak.io/ko/contents/play/nyama-nyama-nyama): 먹는 동물일 때만 폴짝 뛰는 케냐 놀이 · 게임 · 3인+
+- [맘바 · 점점 길어지는 뱀 놀이](https://zemina.wagzak.io/ko/contents/play/mamba): 잡힌 친구가 뒤에 붙어 점점 길어지는 뱀 놀이 · 게임 · 6인+
+- [카고메 카고메 · 노래 끝에 뒤의 친구를 맞히는 놀이](https://zemina.wagzak.io/ko/contents/play/kagome-kagome): 노래가 끝나면 바로 뒤의 친구를 맞히는 일본 놀이 · 게임 · 5인+
+- [룩송 바카 · 웅크린 소를 뛰어넘는 놀이](https://zemina.wagzak.io/ko/contents/play/luksong-baka): 웅크린 소를 손 짚고 뛰어넘는 필리핀 놀이 · 게임 · 3인+
+- [스트레가 코만다 콜로레 · 마녀가 외친 색을 찾는 놀이](https://zemina.wagzak.io/ko/contents/play/strega-comanda-colore): 마녀가 외친 색을 찾아 달리는 이탈리아 놀이 · 게임 · 4인+
+- [오려서 여는 카페놀이](https://zemina.wagzak.io/ko/contents/play/role-play-cafe): 빵과 음료, 그릇과 인물을 오려 주인과 손님이 되어 노는 카페놀이 도안이에요. · 페이퍼 · 1인+
+- [누리와 팡이의 비 오는 놀이터](https://zemina.wagzak.io/ko/contents/play/spot-difference-rainy-playground): 비 오는 놀이터의 그림을 비교하며 다른 곳을 찾는 활동지예요. · 페이퍼 · 1인+
+- [방구의 빨랫줄 상상그리기](https://zemina.wagzak.io/ko/contents/play/imagine-kit-clothesline): 방구의 빨랫줄에서 시작한 상상을 그림으로 그리고, 내 그림의 이야기를 들려주는 활동지예요. · 활동지 · 1인+
+- [꽃을 골라 꽃다발을 만들어요](https://zemina.wagzak.io/ko/contents/play/role-play-flower-shop): 마음에 드는 꽃을 모아 꽃다발을 만들고, 선물할 사람을 떠올리며 꽃가게를 꾸며요. · 페이퍼 · 1인+
+- [누리와 팡이의 가을 숲길](https://zemina.wagzak.io/ko/contents/play/spot-difference-autumn-forest): 가을 숲길의 그림을 비교하며 자연물의 다른 모습을 찾는 활동지예요. · 페이퍼 · 1인+
+- [방구와 떠나는 길 여행](https://zemina.wagzak.io/ko/contents/play/imagine-kit-road-trip): 방구의 첫걸음에서 길과 풍경을 이어 그리고, 내 여행 이야기를 들려주는 상상그리기 활동지예요. · 페이퍼 · 1인+
+- [콩콩이와 코 자요](https://zemina.wagzak.io/ko/contents/play/zemina-coloring-01): 달과 별 색칠공부. 잠든 콩콩이와 밤하늘의 색 고르기 활동을 해 봐요. · 활동지 · 1인 · 1쪽
+- [디디와 달빛 여행](https://zemina.wagzak.io/ko/contents/play/zemina-coloring-02): 달빛 왕관 캐릭터 컬러링. 달과 왕관을 다른 색으로 칠하기 활동을 해 봐요. · 활동지 · 1인 · 1쪽
+- [보보의 구름 이불](https://zemina.wagzak.io/ko/contents/play/zemina-coloring-03): 쉬운 아기 구름 색칠도안. 구름과 별에 마음에 드는 색 하나씩 고르기 활동을 해 봐요. · 활동지 · 1인 · 1쪽
+- [뿌리와 할매의 봄 선물](https://zemina.wagzak.io/ko/contents/play/zemina-coloring-04): 할머니와 봄꽃 색칠공부. 봄꽃과 선물을 고른 두 색으로 꾸미기 활동을 해 봐요. · 활동지 · 1인 · 1쪽
+- [뿌리의 작은 책](https://zemina.wagzak.io/ko/contents/play/zemina-coloring-05): 책 읽는 캐릭터 색칠공부. 표지를 칠하고 책에 이름 지어 주기 활동을 해 봐요. · 활동지 · 1인 · 1쪽
+- [방구가 빼꼼](https://zemina.wagzak.io/ko/contents/play/zemina-coloring-06): 팝콘 통 캐릭터 색칠도안. 팝콘 통의 줄무늬를 번갈아 칠하고 방구 머리 위의 팝콘 한 알을 찾아보기 활동을 해 봐요. · 활동지 · 1인 · 1쪽
+- [디디가 손을 흔들어요](https://zemina.wagzak.io/ko/contents/play/zemina-coloring-07): 손 흔드는 왕관 캐릭터 색칠도안. 왕관을 칠하고 친구에게 할 인사 생각하기 활동을 해 봐요. · 활동지 · 1인 · 1쪽
+- [보보의 꽃잎 이불](https://zemina.wagzak.io/ko/contents/play/zemina-coloring-08): 꽃잎에 잠든 아기 색칠놀이. 보보의 이불처럼 포근해 보이는 꽃잎색 고르기 활동을 해 봐요. · 활동지 · 1인 · 1쪽
+- [몽글이의 꽃잠](https://zemina.wagzak.io/ko/contents/play/zemina-coloring-09): 꽃밭 캐릭터 컬러링. 흩어진 꽃을 찾아 같은 색으로 칠해 보기 활동을 해 봐요. · 활동지 · 1인 · 1쪽
+- [누리와 팡이의 초록 선물](https://zemina.wagzak.io/ko/contents/play/zemina-coloring-10): 친구와 선물 색칠도안. 친구들이 든 선물과 풀밭을 다른 색으로 칠하기 활동을 해 봐요. · 활동지 · 1인 · 1쪽
+- [또또와 작은 꽃](https://zemina.wagzak.io/ko/contents/play/zemina-coloring-11): 꽃을 든 귀여운 캐릭터 색칠공부. 또또가 든 꽃에 가장 좋아하는 색 쓰기 활동을 해 봐요. · 활동지 · 1인 · 1쪽
+- [팡이가 바람에 인사해요](https://zemina.wagzak.io/ko/contents/play/zemina-coloring-12): 나뭇잎 캐릭터 색칠도안. 머리 위 잎을 칠하고 바람 소리 흉내 내기 활동을 해 봐요. · 활동지 · 1인 · 1쪽
+- [몽글이의 꽃 이불](https://zemina.wagzak.io/ko/contents/play/zemina-coloring-13): 꽃이 많은 캐릭터 색칠놀이. 큰 꽃부터 칠하고 작은 꽃을 찾아보기 활동을 해 봐요. · 활동지 · 1인 · 1쪽
+- [콩콩이의 분홍 마음](https://zemina.wagzak.io/ko/contents/play/zemina-coloring-14): 하트 색칠공부 도안. 고마운 사람을 떠올리며 콩콩이 하트 칠하기 활동을 해 봐요. · 활동지 · 1인 · 1쪽
+- [할매와 친구들의 별빛 선물](https://zemina.wagzak.io/ko/contents/play/zemina-coloring-15): 할머니와 친구들 별 색칠공부. 디디의 왕관과 옷, 선물의 색을 따로 골라 보기 활동을 해 봐요. · 활동지 · 1인 · 1쪽
+- [보보와 친구들의 포근한 오후](https://zemina.wagzak.io/ko/contents/play/zemina-coloring-16): 아기와 친구들 색칠도안. 보보의 작은 이불과 친구들이 앉은 자리 칠하기 활동을 해 봐요. · 활동지 · 1인 · 1쪽
+- [누리와 친구들이 연 별 상자](https://zemina.wagzak.io/ko/contents/play/zemina-coloring-17): 별이 나오는 선물 상자 컬러링. 상자에서 나온 별과 리본에 색 입히기 활동을 해 봐요. · 활동지 · 1인 · 1쪽
+- [콩콩이와 친구들의 선물](https://zemina.wagzak.io/ko/contents/play/zemina-coloring-18): 선물 나누는 캐릭터 색칠공부. 그림 속 하트와 두 선물을 찾아 골라 칠하기 활동을 해 봐요. · 활동지 · 1인 · 1쪽
+- [귀여운 캐릭터 무료 색칠공부 도안 18장](https://zemina.wagzak.io/ko/contents/play/zemina-coloring-18-sheets): 달빛, 꽃, 친구와 선물을 만나는 재미나 색칠 도안 A4 18장을 모았어요. · 활동지 · 1인 · 18쪽
+- [내 빙고판 만들기](https://zemina.wagzak.io/ko/contents/play/make-your-bingo-board): 가족이나 친구와 할 빙고판을 만들어 보세요. 3×3·4×4·5×5, 숫자·낱말·빈 판과 디자인을 골라 A4로 인쇄할 수 있어요. · 게임 · 2인+
+- [2027 와그작 재미나 달력](https://zemina.wagzak.io/ko/contents/play/zemina-calendar-2027): 할매와 친구들의 글자 없는 네 컷 만화를 달마다 만나요. 달력에 나의 날을 표시하고, 그달의 짧은 미션을 함께 해봐요. · 활동지 · 1인 · 12쪽
+- [걱정상자 만들기 · 가족 하늘 체크](https://zemina.wagzak.io/ko/contents/play/worry-box-fam-sky): 걱정이 있나요? 메모지에 적어 걱정상자에 담아요. 걱정은 걱정상자가 가지고 있을게요. 오늘 편안히 잘 자요. · 페이퍼 · 1인+
+- [걱정상자 만들기 · 가족 크림 별밤](https://zemina.wagzak.io/ko/contents/play/worry-box-fam-night): 걱정이 있나요? 메모지에 적어 걱정상자에 담아요. 걱정은 걱정상자가 가지고 있을게요. 오늘 편안히 잘 자요. · 페이퍼 · 1인+
+- [걱정상자 만들기 · 가족 봄꽃](https://zemina.wagzak.io/ko/contents/play/worry-box-fam-spring): 걱정이 있나요? 메모지에 적어 걱정상자에 담아요. 걱정은 걱정상자가 가지고 있을게요. 오늘 편안히 잘 자요. · 페이퍼 · 1인+
+- [걱정상자 만들기 · 친구 하늘 체크](https://zemina.wagzak.io/ko/contents/play/worry-box-fri-sky): 걱정이 있나요? 메모지에 적어 걱정상자에 담아요. 걱정은 걱정상자가 가지고 있을게요. 오늘 편안히 잘 자요. · 페이퍼 · 1인+
+- [걱정상자 만들기 · 친구 크림 별밤](https://zemina.wagzak.io/ko/contents/play/worry-box-fri-night): 걱정이 있나요? 메모지에 적어 걱정상자에 담아요. 걱정은 걱정상자가 가지고 있을게요. 오늘 편안히 잘 자요. · 페이퍼 · 1인+
+- [걱정상자 만들기 · 친구 연두 들판](https://zemina.wagzak.io/ko/contents/play/worry-box-fri-meadow): 걱정이 있나요? 메모지에 적어 걱정상자에 담아요. 걱정은 걱정상자가 가지고 있을게요. 오늘 편안히 잘 자요. · 페이퍼 · 1인+
+
+### 토론 (discuss) — 25종
+
+- [어른의 옛날 이야기 인터뷰](https://zemina.wagzak.io/ko/contents/discuss/interview-an-older-person): 어른의 그 시절을 받아 적는 종이 · 페이퍼 · 2인
+- [어른의 일 이야기 인터뷰](https://zemina.wagzak.io/ko/contents/discuss/interview-a-working-adult): 곁의 어른에게 그 일의 하루를 묻는 인터뷰 · 페이퍼 · 2인
+- [친구 사이 인터뷰](https://zemina.wagzak.io/ko/contents/discuss/interview-a-friend): 친구의 요즘을 천천히 묻고 받아 적는 인터뷰 종이 · 페이퍼 · 2인
+- [연인 사이 인터뷰](https://zemina.wagzak.io/ko/contents/discuss/interview-a-lover): 연인의 요즘 마음과 바람을 다시 듣는 인터뷰 종이 · 페이퍼 · 2인
+- [설득하지 않고 듣기](https://zemina.wagzak.io/ko/contents/discuss/listen-without-persuading): 생각이 다른 둘이 차례를 바꾸어 듣는 종이 · 페이퍼 · 2인
+- [시간을 글로 나누기](https://zemina.wagzak.io/ko/contents/discuss/write-about-time-together): 시간 이야기를, 말 대신 글로 · 페이퍼 · 2인
+- [돈을 글로 나누기](https://zemina.wagzak.io/ko/contents/discuss/write-about-money-together): 소리 내기 어려운 돈 이야기 · 페이퍼 · 2인
+- [친구를 글로 나누기](https://zemina.wagzak.io/ko/contents/discuss/write-about-friendship-together): 입으로는 쑥스러운 친구 이야기 · 페이퍼 · 2인
+- [실수를 글로 나누기](https://zemina.wagzak.io/ko/contents/discuss/write-about-mistakes-together): 실수를 꺼내 놓는 조용한 자리 · 페이퍼 · 2인
+- [집을 글로 나누기](https://zemina.wagzak.io/ko/contents/discuss/write-about-home-together): 지금 앉아 있는 이 자리부터 · 페이퍼 · 2인
+- [음식을 글로 나누기](https://zemina.wagzak.io/ko/contents/discuss/write-about-food-together): 입은 쉬고, 손이 대신 말하는 · 페이퍼 · 2인
+- [일을 글로 나누기](https://zemina.wagzak.io/ko/contents/discuss/write-about-work-together): 잘 보이려 하지 않아도 되는 일 이야기 · 페이퍼 · 2인
+- [어른을 글로 나누기](https://zemina.wagzak.io/ko/contents/discuss/write-about-being-an-adult-together): 「어른」이라는 말을 가운데 놓고 · 페이퍼 · 2인
+- [미움을 글로 나누기](https://zemina.wagzak.io/ko/contents/discuss/write-about-hate-together): 미운 마음을 종이 위에만 놓기 · 페이퍼 · 2인
+- [아름다움을 글로 나누기](https://zemina.wagzak.io/ko/contents/discuss/write-about-beauty-together): 설명하지 않아도 되는 아름다움 · 페이퍼 · 2인
+- [죽음을 글로 나누기](https://zemina.wagzak.io/ko/contents/discuss/write-about-death-together): 조금 깊은 이야기를, 천천히 · 페이퍼 · 2인
+- [시작을 글로 나누기](https://zemina.wagzak.io/ko/contents/discuss/write-about-beginnings-together): 아직 시작하지 않은 것들 · 페이퍼 · 2인
+- [부모를 글로 나누기](https://zemina.wagzak.io/ko/contents/discuss/write-about-parents-together): 말로 하면 쉽게 엉키는 이야기 · 페이퍼 · 2인
+- [우리들의 사전 · 마음](https://zemina.wagzak.io/ko/contents/discuss/our-dictionary-heart): 같은 낱말, 서로 다른 온도 · 페이퍼 · 2인+
+- [우리들의 사전 · 경제](https://zemina.wagzak.io/ko/contents/discuss/our-dictionary-money): 돈과 살림에 붙은 말들 · 페이퍼 · 2인+
+- [우리들의 사전 · 인생](https://zemina.wagzak.io/ko/contents/discuss/our-dictionary-life): 나이에 따라 가장 많이 달라지는 말 · 페이퍼 · 2인+
+- [우리들의 사전 · 관계](https://zemina.wagzak.io/ko/contents/discuss/our-dictionary-relationships): 사람과 사람 사이에 놓인 말 · 페이퍼 · 2인+
+- [우리들의 사전 · 삶의 길](https://zemina.wagzak.io/ko/contents/discuss/our-dictionary-life-path): 떠나고 돌아오는 일에 붙은 말 · 페이퍼 · 2인+
+- [우리들의 사전 · 꿈](https://zemina.wagzak.io/ko/contents/discuss/our-dictionary-dreams): 아직 오지 않은 것에 붙은 말 · 페이퍼 · 2인+
+- [우리들의 사전 · 배움](https://zemina.wagzak.io/ko/contents/discuss/our-dictionary-learning): 배우는 일에 붙은 말 · 페이퍼 · 2인+
+
+### 발견 (trace) — 20종
+
+- [고전 따라쓰기 · 논어](https://zemina.wagzak.io/ko/contents/trace/classics-analects): 논어 구절 필사 · 필사 · 1인
+- [고전 따라쓰기 · 도덕경](https://zemina.wagzak.io/ko/contents/trace/classics-tao-te-ching): 짧고 여운이 긴 구절 · 필사 · 1인
+- [고전 따라쓰기 · 명심보감](https://zemina.wagzak.io/ko/contents/trace/classics-myeongsimbogam): 처음 읽는 사람에게 가장 순한 구절 · 필사 · 1인
+- [고전 따라쓰기 · 채근담](https://zemina.wagzak.io/ko/contents/trace/classics-chaegundam): 애쓰다 지친 마음에 닿는 구절 · 필사 · 1인
+- [고전 따라쓰기 · 명상록](https://zemina.wagzak.io/ko/contents/trace/classics-meditations): 로마 황제가 자기에게 쓴 구절 · 필사 · 1인
+- [고전 따라쓰기 · 동의보감](https://zemina.wagzak.io/ko/contents/trace/classics-donguibogam): 몸과 마음을 대하는 구절 · 필사 · 1인
+- [말씀 따라쓰기 · 잠언](https://zemina.wagzak.io/ko/contents/trace/scripture-proverbs): 잠언에서 고른 구절 · 필사 · 1인
+- [고전 따라쓰기 · 성찰](https://zemina.wagzak.io/ko/contents/trace/classics-descartes-meditations): 데카르트 『성찰』의 라틴어 구절을 옮겨 쓰는 종이 · 필사 · 1인
+- [현대 고전 · 어린 왕자](https://zemina.wagzak.io/ko/contents/trace/le-petit-prince): 어린 왕자의 문장을 읽고, 질문에 답하기 · 카드 · 1인
+- [현대 고전 · 노인과 바다](https://zemina.wagzak.io/ko/contents/trace/old-man-and-the-sea): 노인과 바다의 문장을 읽고, 질문에 답하기 · 카드 · 1인
+- [순우리말 100선 따라쓰기 1권 · 땅과 물](https://zemina.wagzak.io/ko/contents/trace/pure-korean-100-vol-01): 순우리말 100선 따라쓰기 1권 · 땅과 물 · 필사 · 1인 · 11쪽
+- [순우리말 100선 따라쓰기 2권 · 하늘과 날씨](https://zemina.wagzak.io/ko/contents/trace/pure-korean-100-vol-02): 순우리말 100선 따라쓰기 2권 · 하늘과 날씨 · 필사 · 1인 · 11쪽
+- [순우리말 100선 따라쓰기 3권 · 마음](https://zemina.wagzak.io/ko/contents/trace/pure-korean-100-vol-03): 순우리말 100선 따라쓰기 3권 · 마음 · 필사 · 1인 · 11쪽
+- [순우리말 100선 따라쓰기 4권 · 사람과 이웃](https://zemina.wagzak.io/ko/contents/trace/pure-korean-100-vol-04): 순우리말 100선 따라쓰기 4권 · 사람과 이웃 · 필사 · 1인 · 11쪽
+- [순우리말 100선 따라쓰기 5권 · 때와 시간](https://zemina.wagzak.io/ko/contents/trace/pure-korean-100-vol-05): 순우리말 100선 따라쓰기 5권 · 때와 시간 · 필사 · 1인 · 11쪽
+- [순우리말 100선 따라쓰기 6권 · 소리와 모양](https://zemina.wagzak.io/ko/contents/trace/pure-korean-100-vol-06): 순우리말 100선 따라쓰기 6권 · 소리와 모양 · 필사 · 1인 · 11쪽
+- [순우리말 100선 따라쓰기 7권 · 몸짓과 움직임](https://zemina.wagzak.io/ko/contents/trace/pure-korean-100-vol-07): 순우리말 100선 따라쓰기 7권 · 몸짓과 움직임 · 필사 · 1인 · 11쪽
+- [순우리말 100선 따라쓰기 8권 · 집과 살림](https://zemina.wagzak.io/ko/contents/trace/pure-korean-100-vol-08): 순우리말 100선 따라쓰기 8권 · 집과 살림 · 필사 · 1인 · 11쪽
+- [순우리말 100선 따라쓰기 9권 · 풀·꽃·동물](https://zemina.wagzak.io/ko/contents/trace/pure-korean-100-vol-09): 순우리말 100선 따라쓰기 9권 · 풀·꽃·동물 · 필사 · 1인 · 11쪽
+- [순우리말 100선 따라쓰기 10권 · 말과 배움](https://zemina.wagzak.io/ko/contents/trace/pure-korean-100-vol-10): 순우리말 100선 따라쓰기 10권 · 말과 배움 · 필사 · 1인 · 11쪽
+
+## 언어별 주소 (51)
+
+- ko: https://zemina.wagzak.io/ko/contents
+- en: https://zemina.wagzak.io/en/contents
+- ja: https://zemina.wagzak.io/ja/contents
+- zh: https://zemina.wagzak.io/zh/contents
+- es: https://zemina.wagzak.io/es/contents
+- fr: https://zemina.wagzak.io/fr/contents
+- de: https://zemina.wagzak.io/de/contents
+- pt-BR: https://zemina.wagzak.io/pt-BR/contents
+- ru: https://zemina.wagzak.io/ru/contents
+- it: https://zemina.wagzak.io/it/contents
+- nl: https://zemina.wagzak.io/nl/contents
+- pl: https://zemina.wagzak.io/pl/contents
+- tr: https://zemina.wagzak.io/tr/contents
+- id: https://zemina.wagzak.io/id/contents
+- ar: https://zemina.wagzak.io/ar/contents
+- he: https://zemina.wagzak.io/he/contents
+- fa: https://zemina.wagzak.io/fa/contents
+- ur: https://zemina.wagzak.io/ur/contents
+- vi: https://zemina.wagzak.io/vi/contents
+- th: https://zemina.wagzak.io/th/contents
+- ms: https://zemina.wagzak.io/ms/contents
+- tl: https://zemina.wagzak.io/tl/contents
+- hi: https://zemina.wagzak.io/hi/contents
+- bn: https://zemina.wagzak.io/bn/contents
+- ta: https://zemina.wagzak.io/ta/contents
+- te: https://zemina.wagzak.io/te/contents
+- ml: https://zemina.wagzak.io/ml/contents
+- kn: https://zemina.wagzak.io/kn/contents
+- gu: https://zemina.wagzak.io/gu/contents
+- pa: https://zemina.wagzak.io/pa/contents
+- mr: https://zemina.wagzak.io/mr/contents
+- ne: https://zemina.wagzak.io/ne/contents
+- cs: https://zemina.wagzak.io/cs/contents
+- da: https://zemina.wagzak.io/da/contents
+- el: https://zemina.wagzak.io/el/contents
+- fi: https://zemina.wagzak.io/fi/contents
+- hu: https://zemina.wagzak.io/hu/contents
+- nb: https://zemina.wagzak.io/nb/contents
+- ro: https://zemina.wagzak.io/ro/contents
+- sv: https://zemina.wagzak.io/sv/contents
+- uk: https://zemina.wagzak.io/uk/contents
+- sr: https://zemina.wagzak.io/sr/contents
+- bg: https://zemina.wagzak.io/bg/contents
+- az: https://zemina.wagzak.io/az/contents
+- kk: https://zemina.wagzak.io/kk/contents
+- mn: https://zemina.wagzak.io/mn/contents
+- uz: https://zemina.wagzak.io/uz/contents
+- ha: https://zemina.wagzak.io/ha/contents
+- sw: https://zemina.wagzak.io/sw/contents
+- yo: https://zemina.wagzak.io/yo/contents
+- zh-TW: https://zemina.wagzak.io/zh-TW/contents
+
+## 운영
+
+- 사이트: https://zemina.wagzak.io/ · 사이트맵: https://zemina.wagzak.io/sitemap.xml
+- 운영사: 주식회사 서커스컴퍼니 — 와그작 홈 https://wagzak.io/ (회사 전체 소개는 https://wagzak.io/llms.txt)
