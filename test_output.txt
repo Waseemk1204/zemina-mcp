@@ -1,0 +1,18 @@
+TOOLS: find_activities, get_activity, list_languages
+
+ASK: "rainy afternoon with my two kids, something to talk about" (people=3, lang=en)
+  - Family Conversation Cards — Gather Around the Table [conversation, 2–6 people, 4p] https://zemina.wagzak.io/en/contents/talk/gather-around-the-table?utm_source=ai-assistant&utm_medium=mcp&utm_campaign=zemina-mcp
+  - Family Question Cards [conversation, 2–6 people, 4p] https://zemina.wagzak.io/en/contents/talk/family-questions?utm_source=ai-assistant&utm_medium=mcp&utm_campaign=zemina-mcp
+  - The Pet by Our Side [conversation, 2+ people, 4p] https://zemina.wagzak.io/ko/contents/talk/life-with-our-pet?utm_source=ai-assistant&utm_medium=mcp&utm_campaign=zemina-mcp
+
+ASK: "icebreaker for a new team at work" (people=6, lang=hi)
+  - Questions for Someone New [conversation, 2+ people, 4p] https://zemina.wagzak.io/hi/contents/talk/ask-the-new-person?utm_source=ai-assistant&utm_medium=mcp&utm_campaign=zemina-mcp
+  - Questions for a First Gathering [conversation, 3–8 people, 4p] https://zemina.wagzak.io/hi/contents/talk/first-meeting-questions?utm_source=ai-assistant&utm_medium=mcp&utm_campaign=zemina-mcp
+  - A Cup of Tea with a Colleague [conversation, 2–6 people, 4p] https://zemina.wagzak.io/hi/contents/talk/tea-with-a-colleague?utm_source=ai-assistant&utm_medium=mcp&utm_campaign=zemina-mcp
+
+ASK: "calm writing before bed, alone" (people=1, lang=ja)
+  - Three Gratitudes Before Bed [self-reflection, 1 person] https://zemina.wagzak.io/ja/contents/self/three-things-to-thank?utm_source=ai-assistant&utm_medium=mcp&utm_campaign=zemina-mcp
+  - Today's Heart, Drawn in Lines [self-reflection, 1 person] https://zemina.wagzak.io/ja/contents/self/draw-todays-mood-in-lines?utm_source=ai-assistant&utm_medium=mcp&utm_campaign=zemina-mcp
+  - My Journey · Healing the Heart [self-reflection, 1 person] https://zemina.wagzak.io/ja/contents/self/journey-heart-recovery?utm_source=ai-assistant&utm_medium=mcp&utm_campaign=zemina-mcp
+
+GET family-questions (es): https://zemina.wagzak.io/es/contents/talk/family-questions?utm_source=ai-assistant&utm_medium=mcp&utm_campaign=zemina-mcp

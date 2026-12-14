@@ -1,0 +1,14 @@
+{
+  "name": "zemina-mcp",
+  "version": "0.1.0",
+  "description": "Unofficial demo MCP server that lets AI assistants find the right ZemiNa printable activity for a moment, in any of its 51 languages.",
+  "type": "module",
+  "main": "server.js",
+  "bin": { "zemina-mcp": "server.js" },
+  "scripts": { "start": "node server.js", "test": "node test.js" },
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "zod": "^3.23.0"
+  }
+}
